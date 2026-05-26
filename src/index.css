@@ -1,0 +1,96 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Montserrat:wght@400;600;800;900&display=swap');
+
+:root {
+  /* Paleta Lippi Outdoor Inspiration (Black, Slate, White, accent red/yellow) */
+  --color-primary: #000000; /* Black */
+  --color-primary-dark: #1a1a1a; 
+  --color-accent: #E3000F; /* Red accent often seen in outdoor gear */
+  --color-accent-light: #ff1a2b;
+  --color-accent-dark: #b3000c;
+  --color-neutral: #888888; /* Slate gray */
+  --color-background: #F0F2F5; /* Light technical grey */
+  --color-surface: #F8F9FA; /* Off-white surface */
+  --color-text-main: #111111;
+  --color-text-muted: #555555;
+  
+  /* Tipografía */
+  --font-heading: 'Montserrat', sans-serif;
+  --font-body: 'Inter', sans-serif;
+  
+  /* Morfología (Sharp, minimal edges) */
+  --radius-sm: 2px;
+  --radius-md: 4px;
+  --radius-lg: 8px; /* Less rounded, more rugged and premium */
+  --radius-full: 9999px;
+
+  /* Transiciones */
+  --transition-spring: 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  --transition-ease: 0.25s ease-in-out;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--color-background);
+  color: var(--color-text-main);
+  line-height: 1.6;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  font-weight: 600;
+  color: var(--color-primary-dark);
+  margin-bottom: 1rem;
+}
+
+/* Base Utilities */
+.btn-primary {
+  background-color: var(--color-primary);
+  color: var(--color-surface);
+  border: none;
+  padding: 12px 28px;
+  border-radius: var(--radius-md);
+  font-family: var(--font-body);
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all var(--transition-ease);
+}
+
+.btn-primary:hover {
+  background-color: var(--color-primary-dark);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(47, 114, 62, 0.2);
+}
+
+.btn-accent {
+  background-color: var(--color-accent);
+  color: var(--color-surface);
+  border: none;
+  padding: 12px 28px;
+  border-radius: var(--radius-md);
+  font-family: var(--font-body);
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all var(--transition-ease);
+}
+
+.btn-accent:hover {
+  background-color: var(--color-accent-light);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(148, 87, 76, 0.2);
+}
+
+/* Layout Utilities */
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
